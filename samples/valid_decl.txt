@@ -1,0 +1,4 @@
+değişken sayı, toplam;
+sayı = 5;
+toplam = 10;
+toplam = toplam + sayı;

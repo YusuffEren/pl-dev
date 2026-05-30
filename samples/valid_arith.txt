@@ -1,0 +1,5 @@
+değişken a, b, sonuç;
+a = 10;
+b = 20;
+sonuç = (a + b) * 3;
+sonuç = sonuç / 2;

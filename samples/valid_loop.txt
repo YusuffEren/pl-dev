@@ -1,0 +1,8 @@
+değişken i, sonuç;
+i = 1;
+sonuç = 0;
+döngü (i < 10) {
+    sonuç = sonuç + i;
+    i = i + 1;
+}
+yazdır(sonuç);
